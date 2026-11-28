@@ -1,0 +1,3 @@
+PyQt6
+psutil
+# Opcionales: pycaw, comtypes y paquetes winrt para funciones multimedia/volumen.
