@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+gamebar_config.json
+gamebar_state.json
+build/
+dist/
+*.spec
+.venv/
+venv/
